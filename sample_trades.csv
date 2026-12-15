@@ -1,0 +1,5 @@
+date,symbol,contracts,api_fee_usd,gross_pnl_usd,broker_balance_delta_usd,slippage_ticks,tick_value_usd
+2026-12-01,MES,3,2.16,125.00,121.34,2,1.25
+2026-12-02,MES,5,3.60,-80.00,-86.10,2,1.25
+2026-12-03,MNQ,2,1.44,95.00,92.56,2,0.50
+2026-12-04,MES,4,2.88,160.00,155.12,1,1.25
